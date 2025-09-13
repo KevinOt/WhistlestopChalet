@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whistlestop Chalet - Mountain Vacation Retreat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        'alpine': {
+                            '50': '#f8fafc',
+                            '100': '#f1f5f9',
+                            '200': '#e2e8f0',
+                            '300': '#cbd5e1',
+                            '400': '#94a3b8',
+                            '500': '#64748b',
+                            '600': '#475569',
+                            '700': '#334155',
+                            '800': '#1e293b',
+                            '900': '#0f172a',
+                            '950': '#020617',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('http://static.photos/nature/1200x630/42');
+            background-size: cover;
+            background-position: center;
+        }
+        .amenity-icon {
+            transition: all 0.3s ease;
+        }
+        .amenity-icon:hover {
+            transform: translateY(-5px);
+        }
+        .booking-form {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .gallery-item {
+            transition: all 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body class="font-sans bg-alpine-50 text-alpine-900">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-serif font-bold text-alpine-800">Whistlestop Chalet</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="#home" class="text-alpine-700 hover:text-alpine-900 px-3 py-2 font-medium">Home</a>
+                        <a href="#about" class="text-alpine-700 hover:text-alpine-900 px-3 py-2 font-medium">About</a>
+                        <a href="#gallery" class="text-alpine-700 hover:text-alpine-900 px-3 py-2 font-medium">Gallery</a>
+                        <a href="#amenities" class="text-alpine-700 hover:text-alpine-900 px-3 py-2 font-medium">Amenities</a>
+                        <a href="#booking" class="bg-alpine-600 text-white px-6 py-2 rounded-full hover:bg-alpine-700 transition duration-300">Book Now</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-alpine-700 hover:text-alpine-900 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern h-screen flex items-center justify-center text-center text-white pt-20">
+        <div class="max-w-4xl mx-auto px-6" data-aos="fade-up">
+            <h1 class="text-5xl md:text-6xl font-serif font-bold mb-6">Escape to Mountain Serenity</h1>
+            <p class="text-xl md:text-2xl mb-10">A luxurious vacation home nestled in the heart of Winter Park, Colorado, offering breathtaking views, World Class Skiing, Mountain Biking, Hiking and creating unforgetable experiences.</p>
+            <a href="#booking" class="bg-white text-alpine-700 px-8 py-3 rounded-full font-medium hover:bg-opacity-90 transition duration-300 inline-block">Check Availability</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10" data-aos="fade-right">
+                    <h2 class="text-3xl font-serif font-bold text-alpine-800 mb-6">Your Mountain Retreat Awaits</h2>
+                    <p class="text-lg text-alpine-600 mb-6">Whistlestop Chalet is a beautifully designed 3-bedroom, 3.5-bath mountain home that sleeps up to 8 guests. Perched at 6,500 feet with panoramic views, our property offers the perfect blend of rustic charm and modern luxury.</p>
+                    <p class="text-lg text-alpine-600 mb-8">Whether you're seeking adventure or relaxation, our home provides the ideal base for your mountain getaway. Enjoy easy access to World Class Skiing and Mountain Biking in the charming town of Winter Park, while returning each evening to your private sanctuary.</p>
+                    <div class="flex space-x-4">
+                        <div class="bg-alpine-100 p-4 rounded-lg">
+                            <div class="flex items-center">
+                                <i data-feather="home" class="text-alpine-600 mr-2"></i>
+                                <span class="font-medium">2,400 sq. ft.</span>
+                            </div>
+                        </div>
+                        <div class="bg-alpine-100 p-4 rounded-lg">
+                            <div class="flex items-center">
+                                <i data-feather="users" class="text-alpine-600 mr-2"></i>
+                                <span class="font-medium">Sleeps 8</span>
+                            </div>
+                        </div>
+                        <div class="bg-alpine-100 p-4 rounded-lg">
+                            <div class="flex items-center">
+                                <i data-feather="mountain" class="text-alpine-600 mr-2"></i>
+                                <span class="font-medium">Walking Distance to Dowtown and Transportation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="rounded-lg overflow-hidden h-64">
+                            <img src="https://a0.muscache.com/im/pictures/miso/Hosting-1262353902875291654/original/44057e38-591f-4733-9c35-f665810e9163.jpeg?im_w=1440" alt="Living room" class="w-full h-full object-cover">
+                        </div>
+                        <div class="rounded-lg overflow-hidden h-64">
+                            <img src="https://a0.muscache.com/im/pictures/miso/Hosting-1262353902875291654/original/1ce25475-3e44-48b5-af68-299315147204.jpeg?im_w=1440" alt="Dining area" class="w-full h-full object-cover">
+                        </div>
+                        <div class="rounded-lg overflow-hidden h-64">
+                            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI2MjM1MzkwMjg3NTI5MTY1NA==/original/aaf2fda2-3cfe-41c1-99d0-cdb3bf631910.jpeg?im_w=1440" alt="Bedroom" class="w-full h-full object-cover">
+                        </div>
+                        <div class="rounded-lg overflow-hidden h-64">
+                            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI2MjM1MzkwMjg3NTI5MTY1NA%3D%3D/original/08b5cd85-4c3d-4837-b32e-5e1c5a0142fb.jpeg?im_w=1440" alt="Mountain view" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-alpine-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-alpine-800 mb-4">Explore Alpine Haven</h2>
+                <p class="text-lg text-alpine-600 max-w-3xl mx-auto">Discover the beauty and comfort of our mountain retreat through these stunning images of our property and surroundings.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md" data-aos="zoom-in">
+                    <img src="http://static.photos/nature/640x360/105" alt="Living area" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/nature/640x360/106" alt="Kitchen" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/nature/640x360/107" alt="Master bedroom" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md" data-aos="zoom-in">
+                    <img src="http://static.photos/nature/640x360/108" alt="Deck with view" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="http://static.photos/nature/640x360/109" alt="Hot tub" class="w-full h-64 object-cover">
+                </div>
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="http://static.photos/nature/640x360/110" alt="Mountain scenery" class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-alpine-800 mb-4">Premium Amenities</h2>
+                <p class="text-lg text-alpine-600 max-w-3xl mx-auto">Our mountain home is equipped with everything you need for a comfortable and memorable stay.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="wifi" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">High-Speed WiFi</h3>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="50">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="coffee" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">Fully Equipped Kitchen</h3>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="tv" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">Smart TVs</h3>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="150">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="thermometer" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">Central Heating/Radiated Floor Heating</h3>
+                </div>
+                <div class="text-center" data-aos="fade-up">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="wind" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">100ft from Free Bus</h3>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="50">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="droplet" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">Private Hot Tub</h3>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="fire" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">Fireplace</h3>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="150">
+                    <div class="amenity-icon bg-alpine-100 p-6 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="parking" class="text-alpine-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-medium text-lg">Attached 2-Car Garage Parking</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-alpine-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold mb-4">What Our Guests Say</h2>
+                <p class="text-lg text-alpine-200 max-w-3xl mx-auto">Hear from visitors who've experienced the magic of Alpine Haven.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/1" alt="Sarah J.">
+                        </div>
+                        <div class="ml-3">
+                            <p class="font-medium">Sarah J.</p>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-alpine-100">"The views from the deck were absolutely breathtaking. We spent every morning with coffee watching the sunrise over the mountains. The home was spotless and had everything we needed."</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/2" alt="Michael T.">
+                        </div>
+                        <div class="ml-3">
+                            <p class="font-medium">Michael T.</p>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-alpine-100">"Perfect location for our ski trip! The house was warm and cozy after long days on the slopes. The hot tub was a fantastic bonus. We'll definitely be back next winter!"</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/3" alt="The Johnson Family">
+                        </div>
+                        <div class="ml-3">
+                            <p class="font-medium">The Johnson Family</p>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                                <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-alpine-100">"Our family had the best vacation at Alpine Haven. The kids loved the game room and we appreciated the fully stocked kitchen. The property was even more beautiful than the photos!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 bg-alpine-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10" data-aos="fade-right">
+                    <h2 class="text-3xl font-serif font-bold text-alpine-800 mb-6">Ready to Book Your Stay?</h2>
+                    <p class="text-lg text-alpine-600 mb-6">Check availability and reserve your dates at Alpine Haven. Our calendar is updated in real-time, so you can book with confidence.</p>
+                    <p class="text-lg text-alpine-600 mb-8">For special requests or questions about the property, don't hesitate to contact us directly. We're happy to help make your mountain getaway perfect.</p>
+                    <div class="bg-alpine-100 p-6 rounded-lg">
+                        <h3 class="font-serif font-bold text-xl text-alpine-800 mb-4">Pricing Information</h3>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between">
+                                <span>Weekday Rate (Mon-Thu)</span>
+                                <span class="font-medium">$300-450/night</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Weekend Rate (Fri-Sun)</span>
+                                <span class="font-medium">$450-600/night</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Weekly Rate (7+ nights)</span>
+                                <span class="font-medium">$10% Discount</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Cleaning Fee</span>
+                                <span class="font-medium">$200</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <div class="bg-white booking-form p-8 rounded-lg">
+                        <h3 class="text-2xl font-serif font-bold text-alpine-800 mb-6">Check Availability</h3>
+                        <form>
+                            <div class="mb-6">
+                                <label for="dates" class="block text-alpine-700 font-medium mb-2">Dates</label>
+                                <input type="text" id="dates" class="w-full px-4 py-3 border border-alpine-200 rounded-lg focus:ring-2 focus:ring-alpine-500 focus:border-alpine-500" placeholder="Select your dates">
+                            </div>
+                            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="adults" class="block text-alpine-700 font-medium mb-2">Adults</label>
+                                    <select id="adults" class="w-full px-4 py-3 border border-alpine-200 rounded-lg focus:ring-2 focus:ring-alpine-500 focus:border-alpine-500">
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                        <option>4</option>
+                                        <option>5+</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="children" class="block text-alpine-700 font-medium mb-2">Children</label>
+                                    <select id="children" class="w-full px-4 py-3 border border-alpine-200 rounded-lg focus:ring-2 focus:ring-alpine-500 focus:border-alpine-500">
+                                        <option>0</option>
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                        <option>4+</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label for="email" class="block text-alpine-700 font-medium mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-alpine-200 rounded-lg focus:ring-2 focus:ring-alpine-500 focus:border-alpine-500" placeholder="Your email address">
+                            </div>
+                            <button type="submit" class="w-full bg-alpine-600 text-white py-3 rounded-lg font-medium hover:bg-alpine-700 transition duration-300">Check Availability</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-alpine-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-serif font-bold mb-4">Alpine Haven</h3>
+                    <p class="text-alpine-300">Your perfect mountain getaway awaits at our luxury vacation rental.</p>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-alpine-300 hover:text-white">Home</a></li>
+                        <li><a href="#about" class="text-alpine-300 hover:text-white">About</a></li>
+                        <li><a href="#gallery" class="text-alpine-300 hover:text-white">Gallery</a></li>
+                        <li><a href="#amenities" class="text-alpine-300 hover:text-white">Amenities</a></li>
+                        <li><a href="#booking" class="text-alpine-300 hover:text-white">Booking</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">Contact</h4>
+                    <ul class="space-y-2 text-alpine-300">
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="w-4 h-4 mr-2"></i>
+                            <span>123 Mountain View Dr, Alpine, CA</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="w-4 h-4 mr-2"></i>
+                            <span>(555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="w-4 h-4 mr-2"></i>
+                            <span>bookings@alpinehaven.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-alpine-300 hover:text-white">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-alpine-300 hover:text-white">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-alpine-300 hover:text-white">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-alpine-800 mt-12 pt-8 text-center text-alpine-400">
+                <p>&copy; 2023 Alpine Haven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
